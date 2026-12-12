@@ -3,6 +3,7 @@
 - https://aiagentsdirectory.com/landscape
 - https://github.com/rohitg00/ai-engineering-from-scratch
 - https://github.com/Shubhamsaboo/awesome-llm-apps
+- [Video Grid AI](https://videogridai.app/)
 - https://designsystemsrepo.ai/
 - https://freellm.net/
 - https://www.kaggle.com/
