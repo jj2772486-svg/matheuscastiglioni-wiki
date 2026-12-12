@@ -1,5 +1,7 @@
 # AI
 
+- [FaceRating.me](https://facerating.me/)
+
 - https://aiagentsdirectory.com/landscape
 - https://github.com/rohitg00/ai-engineering-from-scratch
 - https://github.com/Shubhamsaboo/awesome-llm-apps
